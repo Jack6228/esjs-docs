@@ -1,0 +1,6 @@
+# Things to ignore
+tailwind.config.js
+custom.css
+assets/ESJS_Logos/
+assets/Email_Templates/
+assets/Posters/
