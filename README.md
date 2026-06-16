@@ -6,6 +6,8 @@
 </picture>
 </div>
 
+<br>
+
 This site is made to store branding, information, posters and other resources and materials to help with the promotion and marketing of the Edinburgh Student Journal of Science.
 
 **[Visit the site](https://jack6228.github.io/esjs-docs)**
